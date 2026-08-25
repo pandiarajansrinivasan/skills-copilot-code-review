@@ -49,7 +49,13 @@ body {
   background-color: var(--background);
   font-size: 0.9rem;
 }
-
+.announcement-banner {
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+}
 header {
   text-align: center;
   padding: 12px 0;
@@ -664,3 +670,4 @@ footer {
 #logout-button:hover {
   background-color: rgba(255, 255, 255, 0.3);
 }
+
